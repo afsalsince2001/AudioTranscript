@@ -1,0 +1,8 @@
+openai-whisper==20231106
+torch==2.1.2
+torchaudio==2.1.2
+numpy<2.0
+ffmpeg-python
+soundfile
+scikit-learn
+pyannote.audio==2.1.0

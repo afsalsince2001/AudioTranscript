@@ -1,0 +1,19 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.32,
+      "text": "ḣ性 ἀμε Victor run beliedenda· ḅ shad",
+      "id": 0,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 1.4000000000000001,
+      "end": 3.4,
+      "text": "the",
+      "id": 1,
+      "speaker": "SPEAKER_UNKNOWN"
+    }
+  ],
+  "language": "ml"
+}

@@ -1,0 +1,96 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.12,
+      "text": "just't lose stem",
+      "id": 0,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 2.52,
+      "end": 2.66,
+      "text": "˜",
+      "id": 1,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 2.66,
+      "end": 2.82,
+      "text": "thonda",
+      "id": 2,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 2.82,
+      "end": 12.96,
+      "text": "LC",
+      "id": 3,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 12.96,
+      "end": 14.86,
+      "text": "�ிருஆ",
+      "id": 4,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 14.86,
+      "end": 16.86,
+      "text": "gjort",
+      "id": 5,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 16.86,
+      "end": 18.26,
+      "text": "38",
+      "id": 6,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 18.26,
+      "end": 22.26,
+      "text": "한다",
+      "id": 7,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 22.26,
+      "end": 25.580000000000002,
+      "text": "ஐயோ கிருணாயே! உனக்கு எப்படியும் தைரிமிருந்தாய்",
+      "id": 8,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 25.580000000000002,
+      "end": 27.42,
+      "text": "இப்போதும் என் கண் முன்னாடி வந்து நிற்பாய்.",
+      "id": 9,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 30.700000000000003,
+      "end": 33.94,
+      "text": "இன்று கிதார் காஷ்டமி! உன்னை நான் கொன்னு,",
+      "id": 10,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 33.94,
+      "end": 36.46,
+      "text": "உன் ரத்தத்தைக் குடித்து உன் காரணம் நடனமிடுவேன்.",
+      "id": 11,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 36.46,
+      "end": 37.34,
+      "text": "கங்கி!",
+      "id": 12,
+      "speaker": "SPEAKER_UNKNOWN"
+    }
+  ],
+  "language": "ta"
+}

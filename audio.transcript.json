@@ -1,0 +1,159 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "How many people are there in your family?",
+      "id": 0,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 2.72,
+      "end": 7.36,
+      "text": "There are five people in my family my father mother brother",
+      "id": 1,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 7.92,
+      "end": 9.92,
+      "text": "sister and me",
+      "id": 2,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 10.56,
+      "end": 12.96,
+      "text": "Does your family live in a house or an apartment?",
+      "id": 3,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 14.08,
+      "end": 16.080000000000002,
+      "text": "We live in a house in the countryside",
+      "id": 4,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 17.28,
+      "end": 19.28,
+      "text": "What does your father do?",
+      "id": 5,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 19.76,
+      "end": 23.2,
+      "text": "My father is a doctor. He works at the local hospital",
+      "id": 6,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 24.240000000000002,
+      "end": 26.240000000000002,
+      "text": "How old is your mother?",
+      "id": 7,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 26.400000000000002,
+      "end": 29.68,
+      "text": "She is 40 years old one year younger than my father",
+      "id": 8,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 30.72,
+      "end": 32.72,
+      "text": "Do you have any siblings?",
+      "id": 9,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 32.72,
+      "end": 34.72,
+      "text": "What's his or her name?",
+      "id": 10,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 34.96,
+      "end": 40.88,
+      "text": "Yes, I do. I have one elder brother david and one younger sister mary",
+      "id": 11,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 42.0,
+      "end": 47.92,
+      "text": "Are you the oldest among your brothers and sisters? No, i'm not i'm the second child in my family",
+      "id": 12,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 48.8,
+      "end": 50.8,
+      "text": "What is your mother father like?",
+      "id": 13,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 51.28,
+      "end": 54.400000000000006,
+      "text": "My father likes playing football and my mother likes cooking",
+      "id": 14,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 55.28,
+      "end": 57.28,
+      "text": "Do your parents let you stay out late?",
+      "id": 15,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 58.08,
+      "end": 62.08,
+      "text": "Of course not they always ask me to get home before 10 pm each night",
+      "id": 16,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 62.72,
+      "end": 64.72,
+      "text": "Do you stay with your parents?",
+      "id": 17,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 64.72,
+      "end": 67.28,
+      "text": "Right now no, but I used to",
+      "id": 18,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 68.32000000000001,
+      "end": 70.48,
+      "text": "Does your family usually have dinner together?",
+      "id": 19,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 71.36,
+      "end": 72.88,
+      "text": "Yes, we do",
+      "id": 20,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 72.88,
+      "end": 75.62,
+      "text": "My mom always prepares delicious meals for us",
+      "id": 21,
+      "speaker": "SPEAKER_UNKNOWN"
+    }
+  ],
+  "language": "en"
+}

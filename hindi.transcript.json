@@ -1,0 +1,26 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "text": "कर्म में जुट जायें",
+      "id": 0,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "text": "समय की रेत पर कदमों के निसान",
+      "id": 1,
+      "speaker": "SPEAKER_UNKNOWN"
+    },
+    {
+      "start": 4.0,
+      "end": 6.0,
+      "text": "जुट जायें",
+      "id": 2,
+      "speaker": "SPEAKER_UNKNOWN"
+    }
+  ],
+  "language": "hi"
+}
